@@ -1,10 +1,10 @@
 {
-  "version": "0.0.757",
+  "version": "0.0.758",
   "isBeta": true,
   "channel": "beta",
   "minServerVersion": "0.1.0",
-  "releasedAt": 1797439537642,
-  "title": "MiaTopia v0.0.757 (BETA)",
+  "releasedAt": 1797439600498,
+  "title": "MiaTopia v0.0.758 (BETA)",
   "bannerUrl": "",
   "changelog": "Random text ranting regarding the issues before 1.1.0, **Version 1.1.0 is officially here!** Thank you @everyone who tested and helped by reported bugs!\n\n##  Feature 1\n* **Subfeature** - Random info about the feature!\n* **Subfeature** - Random info about the feature!\n* **Subfeature** - Random info about the feature!\n##  Feature 2\n* **Subfeature** - Random info about the feature!\n* **Subfeature** - Random info about the feature!\n##  Changes\n* **Change** - Random info about the change!\n* **Change** - Random info about the change!\n* **Change** - Random info about the change!\n##  Bug Fixes\n* **Fix** - Random info about the fix!\n* **Fix** - Random info about the fix!\n\n**Enjoy the update & have fun!** :white_heart:\n-# We'll be monitoring stability to make sure everything's stable.",
   "updateNotes": {
@@ -29,25 +29,25 @@
       }
     ]
   },
-  "downloadUrl": "https://github.com/Miasfou/mt-client/releases/download/v0.0.757-beta/bundle.zip",
-  "bundleHash": "5a9b1c8adb527694f5e13deadc1118814d9cda781aa97c8066ec2279add48c33",
-  "bundleSizeBytes": 6564594,
+  "downloadUrl": "https://github.com/Miasfou/mt-client/releases/download/v0.0.758-beta/bundle.zip",
+  "bundleHash": "fff6535b7e75fa9481d86f1fecca25afe859bc7a1b947874274a56da83777f56",
+  "bundleSizeBytes": 6564596,
   "files": {
     "assets/broadcast_command--CaUxfm6.js": "b37c459ae7415905ec0a2f47bf1f7790ded144b2ccd4e79e5ee7371711747879",
-    "assets/browserAll-BkLzJhOw.js": "d2e2b064f83ba0f38020f9c465cd262e5ac9bdf87991a6d2978f8e16276e782d",
+    "assets/browserAll-CKw-z5Mb.js": "700692325195bcdc07add451dc5187761b6f133481cd09d8f8cc8fa62eea6661",
     "assets/chat_command-BgaG6GcU.js": "0c96ebaf5b22e2d008af16d8b43770f1d282bec87bc614bdccb5623e9d6c05a7",
     "assets/client_command_manager-ByeQU8Wq.js": "5d15fc5e61455bc9363d2c72acefa7fa70e92fc279b1c6d7c608732489997708",
     "assets/ghost_command-C3SJt1wI.js": "c5033a35af8631ebd61b1d20c8dfc7177f117cc86b78f0893edc1a6bf7c7ff38",
     "assets/give_command-BMbc9tSB.js": "ce5764d1f1e71021ac8fc9a6add43c0cd827653cc576576ce22420a5e65330ec",
     "assets/go_command-ipkpxt_D.js": "b9dac4a5d29fd722fd42ba302a0e010d5534ced3aa4cb8889415a0304578fe14",
     "assets/help_command-De8EDgNa.js": "ee299c1ab363ce4e381f33d247e306bf1bb5b3c3a8c77bc36e47b57e2e864717",
-    "assets/index-DFrtnEWb.js": "724e3171c71bb418b2449887b0eb833bea46d02affea49982a282cf1f4f9f1af",
+    "assets/index-kyCpnAfq.js": "152f0a0c4624f3d35f3872c74d46e9beda97eb912dd4d4951f81a21237a8c2cc",
     "assets/respawn_command-DEdLbdTB.js": "82036def6d4b7746b7db0dd4f1a5fde57002fc7de7f837bdf92f57c65d1ef73c",
     "assets/style-SSs10Juc.css": "cb50a9d63a0ad7d534e83b59615a7d65a2efad303412adf8630ee5d20fa07159",
     "assets/trade_command-KwzYLeyu.js": "433d606c4f2a0bc4358f4ff8272b2676beb5af4ae285354b2abe27cf65670bb7",
     "assets/warpto_command-BBqughJ2.js": "d61a5b5bcf3875e4f9eda4cfd4c53094a673a371b5a7a44b27fb3f4331f2e6ca",
     "assets/warp_command-DeG7cKgY.js": "23dcfb8361630686458d8386b905f7f3b6b4e9bfbd0de320a2d54356bb5f42ee",
-    "assets/webworkerAll-ByCAcalg.js": "16897b3e83208af75876c29d6a17e0b7902db190cfc42461d7c0b4be0d01e30e",
+    "assets/webworkerAll-DAv_Nesy.js": "44af315dc3dce1d83c29e5f369c882b277df30b4a98ffbf458f9bc90a081171d",
     "audio/access.wav": "d457fd6dd067cd4af6a4055952de65a60c18eb470515e006d5d061c32b07af50",
     "audio/acid.wav": "2300c19c5edaa094b61f65403dbd113644291ceb091bb0ec56d18be2d689145c",
     "audio/ban.wav": "c7254cb7d08a7f2a06af7bed664517e19fcc6894a45a644854015fe34fe55d9f",
@@ -110,7 +110,7 @@
     "audio/windy.wav": "aeaabc9b8ed0ecd90ce5b56899074c980be8a40ceda3e4c4d92bf5b7ea6868c7",
     "audio/world_theme.ogg": "9edbd5eecc65b7d9d1eddbeccaaa5f30f056e8222e848e924e1d0c3c01075f7f",
     "engine.wasm": "a8c861e80ee991427c14f309442eb68ca6df92be2c1472ee7f70d7992d7acdad",
-    "index.html": "1fd4819efa000efa1855f381847d621a74673f22cb729fd9253e4e310a9ff506",
-    "miatopia.mtpak": "3d54a9bfce7a6ea2161401c00667f069ef4add8b6dc2e6075f06134fd8153e2b"
+    "index.html": "b3a8e2f050ff73ec98d8c6a2cb6f870263b06cad216fe4bf35defabb8d8e1600",
+    "miatopia.mtpak": "55efea4524ba7a28983eb11b92f79001783f6b8aec69643f0465a6d967af3544"
   }
 }
